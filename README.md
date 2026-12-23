@@ -1,2 +1,2 @@
 # DSA-Practice-
-This is the file which contain every coding question i practice
+This is the file which contain every coding question i practiced
